@@ -1,5 +1,14 @@
 # app-Termux-performance
 
+App Inspector: Package Name
+https://play.google.com/store/apps/details?id=com.jgba.appinspector&pcampaignid=web_share
+
+Shizuku
+https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api&pcampaignid=web_share
+
+Termux
+https://f-droid.org/packages/com.termux/
+
 Requirements:
 
 - Android device
